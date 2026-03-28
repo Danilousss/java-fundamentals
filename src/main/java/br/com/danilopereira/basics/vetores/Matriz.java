@@ -53,4 +53,39 @@ public class Matriz {
         }
         return result;
     }
+
+    public int [][] inverteColunasMatriz(int [][] mat){
+
+        int linhas = mat.length;
+        int colunas = mat[0].length;
+
+        for (int i = 0; i < linhas; i++) {
+            for (int j = 0; j < colunas/2; j++) {
+                int aux = mat[i][j];
+                mat[i][j] = mat[i][colunas - 1 -j];
+                mat[i][colunas - 1 -j] = aux;
+            }
+        }
+        return mat;
+    }
+
+    public int [][] inverteLinhasMatriz(int [][] mat){
+
+        int linhas = mat.length;
+
+        for (int i = 0; i < linhas/2; i++) {
+            int [] aux = mat[i];
+            mat[i] =  mat[linhas -1 -i];
+            mat[linhas -1 -i] = aux;
+        }
+
+        return mat;
+    }
+
+    public int [][] inverteMatriz(int[][] mat){
+        inverteColunasMatriz(mat);
+        inverteLinhasMatriz(mat);
+        return mat;
+    }
+
 }

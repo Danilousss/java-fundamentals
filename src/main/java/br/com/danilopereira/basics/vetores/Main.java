@@ -1,5 +1,7 @@
 //package br.com.danilopereira.basics.vetores;
 //
+//import java.util.Arrays;
+//
 //public class Main {
 //  public static void main(String[] args){
 //
@@ -14,7 +16,7 @@
 //
 //      Matriz matriz = new Matriz();
 //
-//      System.out.println(matriz.CheckMatriz(mat));
+//      System.out.println(Arrays.deepToString(matriz.inverteMatriz(mat)));
 //  }
 //    }
 //
